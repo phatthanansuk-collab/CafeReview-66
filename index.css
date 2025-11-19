@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+
+*{
+    font-family: 'Roboto', sans-serif; /* ฟอนต์ตัวหลัก */
+    color: #333;
+    line-height: 1.6;
+}
+.carousel-item{
+    height: 500px;
+}
+.navbar-collapse{
+    font-size: 1.1rem;
+    
+}
+body{
+    color: rgb(24, 23, 35);
+    background-color: rgb(226, 221, 211);
+
+}
+/* ขีดล่างข้อความ */
+.navbar-nav .nav-link {
+    text-decoration: none;
+}
+.navbar-nav .nav-link:hover {
+    text-decoration: underline 1px solid #ffffff;
+}
+
+.carousel-image-1{
+    background-image: url("https://scontent.fbkk22-1.fna.fbcdn.net/v/t39.30808-6/498106180_1174626938011667_5581527275515727993_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MoF-u1XHPE4Q7kNvwEDeWKD&_nc_oc=AdnhwOYbhVAI4LgGD8MttJQrrBfK-m8FsRoYR7Mb5i4i0JNuLB8pTfWiAQzEDdNLOCA&_nc_zt=23&_nc_ht=scontent.fbkk22-1.fna&_nc_gid=aTJhhztCn682tj0U1glL9w&oh=00_Afguse5SpFybs00F351iqyy9b-DdZ7JRrkl1Tbr--zgPbA&oe=6919193B");
+    background-size: cover;
+    background-position: center;
+    width: 1000px;
+    height: 450px;
+    text-align: center;
+}
+.carousel-image-2{
+    background-image: url("https://scontent.fbkk22-2.fna.fbcdn.net/v/t39.30808-6/489891497_1144903654317329_3137256104276586228_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8jq6ClWtF5AQ7kNvwF5ahaZ&_nc_oc=AdmACMbWFG0Ik1phkbT1DWAM46wutg6WzTmkJHtDtXKqGDB_D2YL3uZMDpMenFVP0uk&_nc_zt=23&_nc_ht=scontent.fbkk22-2.fna&_nc_gid=k4hdCegnnDx_jj0VSZUyag&oh=00_AfhFWKKE0t7duFXnWDuRZQumKH9tOIi_HLEGr2gDxDCgKA&oe=69191543");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+     text-align: center;
+}
+.carousel-image-3{
+    background-image: url("https://scontent.fbkk22-2.fna.fbcdn.net/v/t39.30808-6/498278026_1175375081270186_8621709334523033935_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=R0pxgEOeF70Q7kNvwEkeLTH&_nc_oc=AdkFX3pL7Af2Dfy4yazCa0NAe3ZNqAcYECIp4KnkEWEhW8wdUpHwRWcAuHQqdaEn-sM&_nc_zt=23&_nc_ht=scontent.fbkk22-2.fna&_nc_gid=4ofjoWfYVmIJISZxI45xQA&oh=00_Afg9iIoq_hWXsUQSsfa5rRCXHo55wZC2hNqrycgQKdOawQ&oe=69191882");
+    background-size: cover;
+    background-position: center;
+    width: 1000;
+    height: 450px;
+     text-align: center;
+}
+.carousel-image-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2023/09/27/ab1f7cac51a74b25939fe7e8a1095aed.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+     text-align: center;
+}
+.carousel-image-5{
+    background-image: url("https://scontent.fbkk22-3.fna.fbcdn.net/v/t39.30808-6/536270427_1255647723242921_7752898253772972372_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=BPJu8kuiNWUQ7kNvwGlb1lz&_nc_oc=Adn6TX74X5Ie_tX9_AcPdffgPe6vVMSKcPjF5s3m6PPMFQ5XQicJyl4zkSsg5BbLqdg&_nc_zt=23&_nc_ht=scontent.fbkk22-3.fna&_nc_gid=z48Ak1Qg7nG8sxofGgIovA&oh=00_Afjzy8-bmtA6yb6j585_JkkQc1_mNkjfEG35d3Tmta-Z9g&oe=6918F776");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/*  2*/
+.carousel-imagee-1{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/03/13/00cf6b89e2914f47aba76872fba6ea9f.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imagee-2{
+    background-image: url("https://img.wongnai.com/p/1600x0/2021/02/26/5b0cf48e1fa3475f862e19d8b15cf97a.jpg");
+     background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imagee-3{
+    background-image: url("https://img.wongnai.com/p/1600x0/2021/07/13/30c1ef0285ba4549b2d3f47cc6757e68.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imagee-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2019/12/19/50bac5ff297e434a9949f8a4621dbf0b.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imagee-5{
+    background-image: url("https://img.wongnai.com/p/1920x0/2025/06/07/4ae4377e8c1e45f5a4964ecf65bb977f.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/* คาเฟ่ 3 */
+.carousel-imager-1{
+    background-image: url("https://img.wongnai.com/p/1920x0/2020/11/01/af903bc0aefc403294a679a17553fdd2.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imager-2{
+    background-image: url("https://img.wongnai.com/p/1600x0/2025/07/06/3e8649abf1334483bbe904c379d861ff.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imager-3{
+    background-image: url("https://img.wongnai.com/p/1600x0/2025/07/06/806a37be07734859b9292ffeca4ea2dd.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imager-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/04/06/25237f931663471db73247d47cc9fb10.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imager-5{
+    background-image: url("https://img.wongnai.com/p/1600x0/2020/12/11/f3fc719834404d2fbc1da88d97de5772.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/* คาเฟ่ 4 */
+.carousel-imageS-1{
+    background-image: url("https://img.wongnai.com/p/1600x0/2025/03/09/0c39b38e23364515a39f4c71ae3ee16b.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imageS-2{
+    background-image: url("https://img.wongnai.com/p/1920x0/2025/03/09/dfa5be20540c488380cc60d01c60a0c9.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageS-3{
+    background-image: url("https://img.wongnai.com/p/1600x0/2021/11/21/f3d30f0f8adc403683fc6701af8fbeef.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageS-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2021/12/05/ae02db5fe227492fa7ecd1578271bf62.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageS-5{
+    background-image: url("https://img.wongnai.com/p/1600x0/2018/05/13/3c79d65d6e76462e91929c45ced90535.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/* คาเฟ่ 5 */
+.carousel-imageH-1{
+    background-image: url("https://img.wongnai.com/p/1600x0/2025/10/06/974e517af3bd4ac0bf6065b9cf7f4dea.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imageH-2{
+    background-image: url("https://img.wongnai.com/p/1600x0/2023/04/24/72cd1ba922e14bd795c4792ba65ea06f.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageH-3{
+    background-image: url("https://img.wongnai.com/p/1600x0/2024/06/24/bdaf4dea326744d1892f4a89b40c2ff1.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageH-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/08/26/f88bed46c8384a1ebf0d6d4241198844.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageH-5{
+    background-image: url("https://img.wongnai.com/p/1600x0/2021/11/22/839dac8a29cf441f83f90c607050ad63.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/* 6 */
+.carousel-imageO-1{
+    background-image: url("https://scontent.fbkk22-1.fna.fbcdn.net/v/t1.15752-9/582620163_1823873901586517_6768783089083834952_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_ohc=omVJ482eFQAQ7kNvwENqhh9&_nc_oc=AdkN5qhR6dRAL3afE_NWMdhmqhKq9_7wzPMklzWIpjIQdD9nbrGAo_gewOpUtLRbz5E&_nc_zt=23&_nc_ht=scontent.fbkk22-1.fna&oh=03_Q7cD3wFyo9dsYH3IqC2pSQSYghZG76PcuQXKRH8MHUIBsRNtLw&oe=69427BD1");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imageO-2{
+    background-image: url("https://scontent.fbkk22-2.fna.fbcdn.net/v/t1.15752-9/581996233_1650551015920387_8783878899912828127_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=9f807c&_nc_ohc=SFNZEVCmIZ8Q7kNvwH5wsqz&_nc_oc=AdnTHE9nf7vr6dhsZvWNNq0BSYspb4-De2J4eqqYKq1OXvZ_Ay70dGio9CoEZaOdw-A&_nc_zt=23&_nc_ht=scontent.fbkk22-2.fna&oh=03_Q7cD3wH5G8QzMcc_AWMyaomgppLdFQAqYmJRYnSf-GTkk5FODw&oe=69425E26");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageO-3{
+    background-image: url("https://scontent.fbkk22-7.fna.fbcdn.net/v/t1.15752-9/579686036_1895913378016422_1664755039911812976_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=9f807c&_nc_ohc=kx0bcTYrmkoQ7kNvwGtjzNw&_nc_oc=Adk2rp_gGIazqsIyAf_FNwbQR2atnz25578NXag_zSBSLXrzWO6Aso9Lk9ntYO6YkvQ&_nc_zt=23&_nc_ht=scontent.fbkk22-7.fna&oh=03_Q7cD3wFY9rHwzUzi2VTqgT6POAuNs-V6ha7na-vy9Y0omfg-MQ&oe=69425F0D");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageO-4{
+    background-image: url("https://scontent.fbkk22-6.fna.fbcdn.net/v/t1.15752-9/584423725_1535860944225365_8336907128619274872_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_ohc=O2anrG7VwIIQ7kNvwG2FqFZ&_nc_oc=AdlOdoeA-rBxb2XPlC7gNubQ_p5gnv0MC_QTlOAyo8E5Xk9bh42sI2diBreRQpAzSVU&_nc_zt=23&_nc_ht=scontent.fbkk22-6.fna&oh=03_Q7cD3wG5cpsfIo41hAptAkGfqfbjBMIctXVHsKHd75oJLR2r-g&oe=69425614");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageO-5{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/09/29/3cc2e632ae99499795834a3f0d7ea325.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+/* คาเฟ่ 7 */
+.carousel-imageT-1{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/05/11/c744e2ae9f2c497a8f0692424f5e5426.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+    
+}
+.carousel-imageT-2{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/05/11/516a2fabdb8646e9a5dd3e57bc06baf2.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageT-3{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/09/15/61bbbb0fea3d449aa7a802693bdc9adc.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageT-4{
+    background-image: url("https://img.wongnai.com/p/1600x0/2022/01/22/d093450328ae4541b941992e82a78095.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
+.carousel-imageT-5{
+    background-image: url("https://img.wongnai.com/p/1920x0/2025/04/15/44259ac365594102aaa2f1be9f45f696.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 1200;
+    height: 450px;
+    text-align: center;
+}
